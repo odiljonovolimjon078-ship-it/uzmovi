@@ -1,0 +1,692 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+
+<div class="w-[100%] h-auto bg-[#161D25] ">
+    <div class="container flex  justify-center">
+        <div>
+            <style>
+                .min {
+                    border-left: 5px solid blue;
+                    padding-left: 10px;
+                }
+
+                @media (max-width: 300px) {
+                    .max {
+                        width: 1000px;
+                        height: 1000px;
+                    }
+
+                    .min {
+                        display: none;
+                    }
+
+                    .mon {
+                        display: none;
+                    }
+
+                    .man {
+                        display: none;
+                    }
+
+                    .mien {
+                        display: none;
+                    }
+                }
+
+                @media (max-width: 600px) {
+                    .max {
+                        width: 100%;
+                        height: 100%;
+                    }
+
+                    .mon {
+                        display: none;
+                    }
+
+                    .man {
+                        display: none;
+                    }
+
+                    .mien {
+                        display: none;
+                    }
+                }
+
+                @media (max-width: 900px) {
+                    .max {
+                        width: 100%;
+                        height: 100%;
+                    }
+
+
+                    .man {
+                        display: none;
+                    }
+
+                    .mien {
+                        display: none;
+                    }
+                }
+            </style>
+            </head>
+
+
+            <div class="max w-[1000px] h-[500px]  m-[auto]">
+                <div class="justify-between flex p-[30px] gap-[20px]">
+                    <h1 class=" mah min font-bold text-[20px] text-[#A5BBDC] ml-[10px] flex gap-[20px]">TARJIMA
+                        KINOLAR
+                    </h1>
+
+                    <div class="flex mt-[15px] ">
+                        <div class="w-[10px] h-[5px] bg-[#02b0e480] ml-[5px]"></div>
+                        <div class="w-[10px] h-[5px] bg-[#fff] ml-[5px]"></div>
+                    </div>
+                </div>
+
+
+                <div class="flex flex-wrap">
+                    {% for kino in kino %}
+                    <a href="{% url 'movie_inside' movie_id=kino.id %}">
+                        <div class=" mun w-[223px] bg-[#2d2d3d] p-[4px] rounded-[2px] ml-[20px] mt-10">
+                            <div>
+                                <img class="h-[325px] object-cover  w-" src="{{ kino.main_banner.url }}" alt="">
+                            </div>
+                            <div class="text-center p-[7px] pb-[10px]">
+                                <span class="text-[#6E879F] text-[14px] text-center  ">
+                                    {{kino.nomi}}
+                                </span>
+                            </div>
+
+                        </div>
+                    </a>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <body>
+                <div class="wrapper flex align-center justify-center mt-[150px]">
+
+
+                    <div class="BA  flex align-center justify-center mt-[300px]  ">
+
+                        <div class="ora w-[446px] h-[319px] ">
+
+                            <swiper-container class="mySwip mt-[15px] " pagination="true" pagination-type="progressbar"
+                                navigation="true">
+
+
+                                <swiper-slide>
+                                    <img src="https://images.uzmovi.tv/2025-12-05/fcdfc2563cab4845422ed5d37010c40d.jpg"
+                                        alt="">
+                                </swiper-slide>
+                                <swiper-slide>
+                                    <img src="https://images.uzmovi.tv/2025-10-02/fa1730e178586e4f5141ab9c67918f05.jpg"
+                                        alt="">
+                                </swiper-slide>
+                                <swiper-slide>
+                                    <img src="https://images.uzmovi.tv/2025-10-01/590482c87de5590c6bc374b7d8700f0b.jpg"
+                                        alt="">
+                                </swiper-slide>
+
+                            </swiper-container>
+                            <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+                            <h1 class=" text-center mt-[10px]  ">Hayvonlar dunyosi/ o`zbek tilida <br>
+                                Hayvonlar dunyosi 2 / o`zbek tilida 2
+                            </h1>
+
+
+                        </div>
+
+                        <div class="oraydi  ">
+                            <div class="right w-[426px] h-[70px] ml-[20px] rounded-[5px] flex  m-[10px]   ">
+                                <div class="left5 w-[110px] h-[70px] flex justify-center ">
+                                    <img src="https://kinochi.net/uploads/450x450/860268e7c77321703970c358e8cebc5d.jpg"
+                                        alt="">
+                                </div>
+                                <div class="yoz m-[10px]">
+                                    <h1 class=" mt-[10px]">Odisey Odisey filimi rasmiy treyler </h1>
+                                </div>
+                            </div>
+
+
+                            <div class="right2 w-[426px] h-[70px] ml-[20px] rounded-[5px] flex  m-[10px]  ">
+                                <div class="left5 w-[110px] h-[70px] flex justify-center ">
+                                    <img src="https://kinochi.net/uploads/450x450/7643d7e7471d93b417fe09c7912de0ed.png"
+                                        alt="">
+                                </div>
+                                <div class="yoz m-[10px]">
+                                    <h1 class="">
+                                        Qasoskorlar 5: Qiyomat kuni filimi birinchi <br> rasmiy treyler
+
+                                    </h1>
+                                </div>
+                            </div>
+
+
+
+                            <div class="right3 w-[426px] h-[70px] ml-[20px] rounded-[5px] flex  m-[10px] ">
+                                <div class="left5 w-[110px] h-[70px] flex justify-center ">
+                                    <img src="https://kinochi.net/uploads/450x450/e6263c983abe60cab95565f418d790b2.jpg"
+                                        alt="">
+                                </div>
+                                <div class="yoz m-[10px]">
+                                    <h1 class=" mt-[8px]"> Koreyalik aktyor Li Byon Xon jurnal zo`r</h1>
+                                </div>
+                            </div>
+
+
+                            <div class="right4 w-[426px] h-[70px] ml-[20px] rounded-[5px] flex  m-[10px] ">
+                                <div class="left5 w-[110px] h-[70px] flex justify-center ">
+                                    <img src="https://kinochi.net/uploads/450x450/45d5b970759c1e98bd33994a03cb2a21.jpg"
+                                        alt="">
+                                </div>
+                                <div class="yoz m-[10px]">
+                                    <h1 class=" mt-[8px]">“Sohibjamol va maxluq” filmidagi yovuz </h1>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+            </body>
+
+            <style>
+                body {
+                    color: #6e879f;
+                    background-color: #161d25;
+                }
+
+                swiper-container {
+                    width: 426px;
+                    height: 240px;
+
+                }
+
+                swiper-slide {
+                    text-align: center;
+                    font-size: 18px;
+                    background: #ac0808;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+
+
+                swiper-slide img {
+                    display: block;
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+
+                .rasm1 {
+                    width: 426px;
+                    height: 240px;
+                    background-image: url(/img/rasm1.jpg);
+                    background-position: center;
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                }
+
+                .rasm2 {
+                    width: 426px;
+                    height: 240px;
+                    background-image: url(/img/rasm2.jpg);
+                    background-position: center;
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                }
+
+                .rasm3 {
+                    width: 426px;
+                    height: 240px;
+                    background-image: url(/img/rasm3.jpg);
+                    background-position: center;
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                }
+
+                .ora {
+                    background-color: #222933;
+                    border-radius: 3px;
+                }
+
+                .rasm4 {
+                    width: 100px;
+                    height: 50px;
+                    background-image: url(/img/rasm4.jpg);
+                    background-position: center;
+                    background-repeat: no-repeat;
+                    background-size: cover;
+
+                }
+
+                .rasm5 {
+                    width: 100px;
+                    height: 50px;
+                    background-image: url(/img/rasm5.jpg);
+                    background-position: center;
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                }
+
+                .rasm6 {
+                    width: 100px;
+                    height: 50px;
+                    background-image: url(/img/rasm6.jpg);
+                    background-position: center;
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                }
+
+                .rasm7 {
+                    width: 100px;
+                    height: 50px;
+                    background-image: url(/img/rasm7.jpg);
+                    background-position: center;
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                }
+
+                .right {
+                    background-color: #222933;
+                }
+
+                .right2 {
+                    background-color: #222933;
+                }
+
+                .right3 {
+                    background-color: #222933;
+                }
+
+                .right4 {
+                    background-color: #222933;
+                }
+
+                .left5 {
+                    background-color: #2e3b4a;
+                }
+            </style>
+
+            <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+            <script>
+                var swiper = new Swiper(".mySwiper", {
+                    slidesPerView: 4,
+                    spaceBetween: 30,
+                    freeMode: true,
+                    pagination: {
+                        el: ".swiper-pagination",
+                        clickable: true,
+                    },
+                });
+            </script>
+            v>
+            >
+            <style>
+                @media (max-width: 480px) {
+                    body {
+                        margin: 0;
+                        background: #0f172a;
+                    }
+
+                    .warapper {
+                        display: flex;
+                        justify-content: center;
+                        padding: 12px;
+                    }
+
+                    .w-\[320px\] {
+                        width: 100% !important;
+                        max-width: 360px;
+                    }
+
+                      html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    swiper-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+    height: 566px;
+
+
+      justify-content: center;
+      align-items: center;
+    }
+
+    swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+                    img {
+                        max-width: 100%;
+                        height: auto;
+                    }
+
+                    img.h-\[360px\] {
+                        height: auto;
+                    }
+
+                    h1,
+                    h2 {
+                        font-size: 14px;
+                    }
+
+                    p {
+                        font-size: 13px;
+                        line-height: 1.5;
+                    }
+
+                    button {
+                        width: 100%;
+                    }
+                }
+            </style>
+    <div class="warapper">
+        <div class="w-[320px]">
+            <div class="grid grid-cols-4 mb-4 rounded-md overflow-hidden">
+                <div
+                    class="bg-[#229ED9] h-[68px] flex items-center justify-center hover:bg-[#313842] text-[#313842] transition-[2s]">
+                    <i class="bi bi-telegram text-[30px] text-[#fff]"></i>
+                </div>
+                <div
+                    class="bg-[#c4302b] h-[68px] flex items-center justify-center hover:bg-[#313842] text-[#313842] transition-[2s]">
+                    <i class="bi bi-youtube text-[30px] text-[#fff]"></i>
+                </div>
+                <div
+                    class="bg-black h-[68px] flex items-center justify-center hover:bg-[#313842] text-[#313842] transition-[2s]">
+                    <i class="bi bi-tiktok text-[30px] text-[#fff]"></i>
+                </div>
+                <div
+                    class="bg-[#833AB4] h-68px flex items-center justify-center hover:bg-[#313842] text-[#313842] transition-[2s]">
+                    <i class="bi bi-instagram text-[30px] text-[#fff]"></i>
+                </div>
+            </div>
+                    <div class="bg-[#25313f] rounded-md p-4 relative">
+                        <span class="absolute left-0 top-4 h-8 w-1 bg-[#4fc3f7]"></span>
+                        <h2 class="text-[#8fc4ff] font-semibold mb-3 tracking-wide">
+                            TASODIFIY FILMLAR
+                        </h2>
+<div class="max-w-6xl mx-auto px-4 py-8">
+
+
+                          <swiper-container class="mySwiper" space-between="30" pagination="false" pagination-clickable="true">
+    <swiper-slide>             
+                   <div class="rounded-md overflow-hidden mb-3">
+                            <img src="https://images.uzmovi.tv/2026-01-17/55baf4b91f649a5be4553c950e9eaa3b.jpg"
+                                alt="Super-Muper" class="w-[280px] h-[360px] object-cover">
+
+                        </div>
+    <p class="text-sm text-gray-300 text-center leading-relaxed">
+	Super-Muper qahramon Super kim premyera uzbek o'zbek tilida
+                        </p>
+                        </swiper-slide>
+    <swiper-slide>              
+                    <div class="rounded-md overflow-hidden mb-3">
+                            <img src="https://images.uzmovi.tv/2026-01-17/85792513c60e228ba9bbbad1d55bda7f.jpg"
+                                alt="Avatar 3" class="w-[280px] h-[360px] object-cover">
+                        </div>
+                                   <p class="text-sm text-gray-300 text-center leading-relaxed">
+	Qonli yangi yil rojdestvo premyera uzbek o'zbek tilida
+                        </p>
+                    </swiper-slide>
+    <swiper-slide>                    
+              <div class="rounded-md overflow-hidden mb-3">
+                            <img src="http://images.uzmovi.tv/2026-01-16/3a9b5a60160c57ddbfde8080406e1b5b.jpg"
+                                alt="Avatar 3" class="w-[280px] h-[360px] object-cover">
+
+                        </div>
+                        <p class="text-sm text-gray-300 text-center leading-relaxed">
+Tan mahram (qozoq filmi premyerasi)
+                        </p>
+                    </swiper-slide>
+
+  </swiper-container>
+
+
+
+</div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-element-bundle.min.js"></script>
+
+
+
+
+                        <div class="flex justify-center gap-2 mt-4">
+                            <span class="w-3 h-1 bg-[#4fc3f7] rounded"></span>
+                            <span class="w-3 h-1 bg-gray-500 rounded"></span>
+                            <span class="w-3 h-1 bg-gray-500 rounded"></span>
+                        </div>
+                    </div>
+
+
+            <div class="w-full flex justify-center pb-6 mt-[20px]">
+                <div class="w-[320px] bg-[#1e2a38] rounded-md p-4">
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="w-1 h-6 bg-purple-500"></span>
+                        <h2 class="text-lg font-semibold text-[#9fc5ff]">
+                            ENG YAXSHI DONORLAR
+                        </h2>
+                    </div>
+                    <div class="bg-[#7a875f] rounded-md p-3 flex items-center gap-3 mb-3">
+                        <div
+                            class="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center text-xs font-bold">
+                            <img class="rounded-[20px]"
+                                src="https://lh3.googleusercontent.com/a/ACg8ocLnHgDFbrHkKxliP63nchWBJHRBgNXnKCyZEL3hUcKpPxA=s96-c"
+                                alt="">
+                        </div>
+                        <div class="flex-1 bg-[#707c58]">
+                            <p class="font-semibold text-[#fff] flex items-center gap-1">
+                                👑 Sunnat Azizov
+                            </p>
+                            <p class="text-sm text-[#fff]">310 000 so'm</p>
+                        </div>
+                    </div>
+                    <div class="bg-[#2c3e52] rounded-md p-3 flex items-center gap-3 mb-3">
+                        <img class="w-10 rounded-[20px]"
+                            src="https://lh3.googleusercontent.com/a/ACg8ocJAOgo1mLp7hEYuM2WDteOekfbyohlnDjWYKdtqoJo1=s96-c"
+                            alt="">
+                        <div>
+                            <p class="font-semibold text-[#fff]">Islomjon Jo'raboyev</p>
+                            <p class="text-sm text-[#fff]">210 000 so'm</p>
+                        </div>
+                    </div>
+                    <div class="bg-[#2c3e52] flex gap-[8px] rounded-md p-3 mb-3">
+                        <div>
+                            <img class="w-10 rounded-[20px]"
+                                src="https://lh3.googleusercontent.com/a/ACg8ocLnHgDFbrHkKxliP63nchWBJHRBgNXnKCyZEL3hUcKpPxA=s96-c"
+                                alt="">
+                        </div>
+                        <div>
+                            <p class="font-semibold text-[#fff]">abdurashid_s_SsS</p>
+                            <p class="text-sm text-[#fff]">175 000 so'm</p>
+                        </div>
+                    </div>
+                    <div class="bg-[#2c3e52] rounded-md p-3 flex items-center gap-3 mb-3">
+                        <img class="w-10 rounded-[20px]"
+                            src="https://cdn4.telesco.pe/file/jDzVqf5h0VP2Lu4T5W6Mg9FgNEZSVBdzRJogRYGHLXTnmrkBzdS2cLTlF04BXUd7rkIeUPV50f-7vn4PDoOjZ83xg5WwvudXCaB0g3WZRUpQoRY12_LU9bVEkg7Q4wpHoAMMTEHObSDitu1MNB6RONzVXNz1Tvmrr71DCa9UNzurOvOzrjLHRobyZ5-gXqfzkM_NGx2XGkdhH6RyFg35m8mpLt1pP57Bofzip3uvjMlmC09YomzCE-aecfnUueebRAVLjPGRTZ3m-Hl-896eDJOf-amTDWDZsOMTy6GU9qHmIdLiCxVKoweAa68sl9uOo1v5te9inuyPjqDzdsM7-w.jpg"
+                            alt="">
+                        <div>
+                            <p class="font-semibold text-[#fff]">OYATILLO Raximjonov</p>
+                            <p class="text-sm text-gray-300 text-[#fff]">150 500 so'm</p>
+                        </div>
+                    </div>
+                    <div class="bg-[#2c3e52] rounded-md p-3 flex items-center gap-3 mb-4">
+                        <img class="w-10 rounded-[20px]"
+                            src="https://lh3.googleusercontent.com/a/ACg8ocJAOgo1mLp7hEYuM2WDteOekfbyohlnDjWYKdtqoJo1=s96-c"
+                            alt="">
+                        <div>
+
+                            <p class="font-semibold text-[#fff]">Shamsiddin Ramazonov</p>
+                            <p class="text-sm text-[#fff]">125 000 so'm</p>
+                        </div>
+                    </div>
+
+
+                    <button
+                        class="w-full bg-[#6f933b] text-[#fff] hover:bg-[#7fa84a] transition rounded-md py-3 font-semibold">
+                        DONAT QILISH>
+                    </button>
+
+                </div>
+            </div>
+
+
+            <div class="w-[320px] bg-[#22303c] rounded-lg overflow-hidden text-white">
+                <div class="bg-[#6f4a8e] px-4 py-3 flex justify-between items-center">
+                    <h1 class="font-bold text-sm">YUQORI REYTINGDA</h1>
+                    <div class="w-6 h-6 bg-[#5b3c73] rounded-full flex items-center justify-center">
+                        <span class="text-lg">−</span>
+                    </div>
+                </div>
+
+                <div class="p-4 border-b border-[#2f3f4f] flex gap-4">
+                    <img src="https://images.uzmovi.tv/2024-12-09/1437e38b17a5350aa0965b0d4bf22349.jpg"
+                        class="w-20 h-28 object-cover rounded" />
+                    <div class="flex-1">
+                        <h2 class="font-semibold text-sm mb-2">
+                            O'RGIMCHAK-ODAM: UYGA YO'L YO'Q
+                        </h2>
+                        <span class="inline-block bg-[#2f3f4f] text-xs px-2 py-1 rounded mb-3">
+                            Tarjima kinolar
+                        </span>
+                        <div class="flex items-center gap-4 text-sm">
+                            <span class="text-green-400 flex items-center gap-1"><i
+                                    class="bi bi-hand-thumbs-up"></i>
+                                +34271</span>
+                            <span class="text-red-400"><i class="bi bi-hand-thumbs-down"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-4 border-b border-[#2f3f4f] flex gap-4">
+                    <img src="https://images.uzmovi.tv/2024-12-09/477d079557d04030b2d79ccdc2c0676d.jpg"
+                        class="w-20 h-28 object-cover rounded" />
+                    <div class="flex-1">
+                        <h2 class="font-semibold text-sm mb-2">
+                            VENZDEY WEDNESDEY UENZDEY ADAMSLAR
+                        </h2>
+                        <span class="inline-block bg-[#2f3f4f] text-xs px-2 py-1 rounded mb-3">
+                            Tarjima kinolar
+                        </span>
+                        <div class="flex items-center gap-4 text-sm">
+                            <span class="text-green-400"><i class="bi bi-hand-thumbs-up"></i> +34182</span>
+                            <span class="text-red-400"><i class="bi bi-hand-thumbs-down"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-4 border-b border-[#2f3f4f] flex gap-4">
+                    <img src="https://images.uzmovi.tv/ii/1632628561/6b492ede/36011617.jpg"
+                        class="w-20 h-28 object-cover rounded" />
+                    <div class="flex-1">
+                        <h2 class="font-semibold text-sm mb-2">
+                            XAVFLI O'YIN KALMAR O'YINI UZBEK
+                        </h2>
+                        <span class="inline-block bg-[#2f3f4f] text-xs px-2 py-1 rounded mb-3">
+                            Tarjima kinolar
+                        </span>
+                        <div class="flex items-center gap-4 text-sm">
+                            <span class="text-green-400"><i class="bi bi-hand-thumbs-up"></i> +26926</span>
+                            <span class="text-red-400"><i class="bi bi-hand-thumbs-down"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="p-4 border-b border-[#2f3f4f] flex gap-4">
+                    <img src="https://images.uzmovi.tv/2024-12-09/940dc5555f6d28524b939cee729da822.jpg"
+                        class="w-20 h-28 object-cover rounded" />
+                    <div class="flex-1">
+                        <h2 class="font-semibold text-sm mb-2">
+                            LUTSIFER LUSIFER LYUTSIFER UZBEK
+                        </h2>
+                        <span class="inline-block bg-[#2f3f4f] text-xs px-2 py-1 rounded mb-3">
+                            Tarjima kinolar
+                        </span>
+                        <div class="flex items-center gap-4 text-sm">
+                            <span class="text-green-400"><i class="bi bi-hand-thumbs-up"></i> +21531</span>
+                            <span class="text-red-400"><i class="bi bi-hand-thumbs-down"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="divide-y divide-[#2f3f4f]">
+                    <button class="w-full px-4 py-3 flex justify-between items-center text-sm">
+                        KO'P MUHOKAMA QILINGAN
+                        <span class="text-xl">＋</span>
+                    </button>
+                    <button class="w-full px-4 py-3 flex justify-between items-center text-sm">
+                        KO'P KO'RILGAN
+                        <span class="text-xl">＋</span>
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="w-[320px] bg-[#22303c] rounded-lg mt-4 p-4 text-white">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="w-[3px] h-6 bg-purple-500"></span>
+                    <h2 class="font-semibold text-sm text-gray-200">TEGLAR BULUTI</h2>
+                </div>
+
+                <div class="flex flex-wrap gap-2 text-sm">
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">komediya</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">Biznesmenlar</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">yangi</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">Qutqaruvchilar</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">Nishabdham</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">ko'chib</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">Jafo</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">o'zbek</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">xizmatchisi</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">Professional</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">Quest</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">o'zbek tilida</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">uzbek</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">Unutilgan</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">serial</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">Eela</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">Gaddar</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">qismlari</span>
+                    <span class="bg-[#2f3f4f] hover:bg-[#98b3cd] px-3 py-1 rounded">Talvasa</span>
+                </div>
+
+            </div>
+
+
+        </div>
+    </div>
+
+        </div>
+    </div>
+</div>
+
+
+{% endblock %}
